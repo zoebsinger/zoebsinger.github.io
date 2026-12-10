@@ -92,22 +92,3 @@ Recent posters
 * <strong>Boundy-Singer, Z.M.</strong>, Raj, A., Ziemba, C.M., Goris, R.L.T. Improving perceptual confidence with practice. Cognitive Computational Neuroscience, 2024.
 
 Full poster list in the [complete CV](http://zoebsinger.github.io/files/ZBS_CV.pdf).
-
-Mentorship and outreach
-======
-* Mentor, MIT: Srinidhi Nadiu (Jazayeri lab RA), Kateryna Panikhina (MSRP)
-* SURE (Summer Undergraduate Research Experience) mentor, UT Austin, 2023
-* Schrödinger's Pint public science talk series, lecturer, 2023
-* Present Your PhD youth science workshop, UT Austin, 2022
-* Neuroscience Undergraduate Reading Program (NURP) mentor, UT Austin, 2018 – 2020
-
-Teaching
-======
-* UT Austin, Spring 2021 & Spring 2022: Teaching assistant for PSY 194 – Ethics and professional development
-
-Skills
-======
-* MATLAB
-* Python
-* LaTeX
-* Adobe Illustrator
